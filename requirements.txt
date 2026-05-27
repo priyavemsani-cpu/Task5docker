@@ -1,0 +1,2 @@
+# Student Management System has no external dependencies
+# This file is empty as the application uses only Python standard library
